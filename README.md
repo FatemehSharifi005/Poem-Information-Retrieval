@@ -2,6 +2,8 @@
 
 A simple Information Retrieval (IR) system for English poems using **TF-IDF** and **Cosine Similarity**. The project allows users to search for poems by entering keywords and retrieves the most relevant poems based on textual similarity.
 
+**Dataset:** The project uses a collection of **100 English poems** scraped from the web.
+
 ## Features
 
 - Scrape poems from a website
@@ -83,3 +85,7 @@ python src/search_engine.py
 - Support phrase search
 - Build a graphical user interface (GUI)
 - Use a larger poem dataset
+
+## Data Source
+
+The poem collection was scraped from **PoemHunter** for educational purposes.
